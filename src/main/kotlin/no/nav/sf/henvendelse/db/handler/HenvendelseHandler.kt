@@ -150,7 +150,6 @@ class HenvendelseHandler(
                     Response(OK)
                         .header("cache_last_modified", formattedLastModified)
                         .body(result.json)
-                File("/tmp/probe-$aktorIdParam").writeText(wouldBeResponse.toMessage())
                 Response(OK).body("Found cached entry on $aktorIdParam - cache_last_modified $formattedLastModified")
             }
         }
